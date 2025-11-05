@@ -2,39 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Basic CSS Reset */
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+@layer base {
+  body {
+    font-family: 'Raleway', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Mulish', sans-serif;
+  }
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Inter', sans-serif; /* Assuming Inter font, can be changed */
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  background-color: #f9fafb; /* lightBg */
-  color: #111827; /* darkText */
-}
-
-/* Custom scrollbar for better aesthetics */
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #f1f1f1;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #888;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #555;
+html, body, #root { 
+  height: 100%; 
 }
